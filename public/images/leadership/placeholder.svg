@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600" role="img" aria-label="Photo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1f4f8"/>
+      <stop offset="1" stop-color="#dce2ec"/>
+    </linearGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fb0c6"/>
+      <stop offset="1" stop-color="#7f93ad"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="500" height="600"/></clipPath>
+  </defs>
+  <rect width="500" height="600" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <circle cx="250" cy="300" r="215" fill="#ffffff" opacity=".45"/>
+    <circle cx="250" cy="248" r="92" fill="url(#fig)"/>
+    <path d="M62 600C62 468 146 388 250 388s188 80 188 212z" fill="url(#fig)"/>
+  </g>
+</svg>
